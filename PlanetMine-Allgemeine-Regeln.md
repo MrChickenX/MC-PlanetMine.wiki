@@ -49,3 +49,5 @@
 * **9.2** Es ist verboten, Accounts zu hacken. _(Permanenter Ban)_
 * **9.3** Es ist verboten, Accounts zu verkaufen, egal ob mit Spielwährung oder echter Währung. _(Permanenter Ban)_
 * **9.4** Die Entscheidung der Administratoren bezüglich Sperren ist endgültig, es sei denn, neue, signifikante Informationen werden bereitgestellt.
+
+Stand 13.12.2024 (18:58)
