@@ -12,21 +12,27 @@
 * **2.3** Jeder ist für den Schutz seiner persönlichen Daten verantwortlich.
 * **2.4** Es ist verboten, sexuelle Begriffe im Chat oder Sprachchat zu senden. _(Ban für 14 Tage)_
 * **2.5** Es ist verboten, rassistische Begriffe im Chat oder Sprachchat zu senden. _(Ban für 14 Tage)_
-* **2.6** Es ist verboten, jegliche Art von Werbung zu machen. _(Ban für 30 Tage)_
+* **2.6** Es ist verboten, jegliche Art von Werbung (vor allem für andere Server) zu machen. _(Ban für 30 Tage)_
 * **2.7** Respektiere andere Spieler und deren Meinungen. Belästigungen oder Mobbing sind nicht erlaubt. _(Ban für 7 Tage)_
+* **2.8** Sprachen: In allen Chats gilt Deutsch als Sprache. Es dürfen keine anderen Sprachen verwendet werden (Ausnahme: Englisch). _(Ban für 7 Tage)_
+* **2.9** Kein Spam: Wiederholtes Senden derselben Nachricht oder übermäßiger Einsatz von Großbuchstaben ist untersagt. _(Kick)_
+* **2.10** Aufzeichnungen: Das Aufzeichnen von Voice-Chat-Sitzungen ist nicht erlaubt. _(Ban für 30 Tage)_
 
 ## 3. Registrierung und Profil
-* **3.1** Der Benutzername darf keine Fluchwörter oder Beleidigungen enthalten. _(Permanenter Ban)_
-* **3.2** Der Benutzername darf nicht sexistisch oder rassistisch sein. _(Permanenter Ban)_
+* **3.1** Der Benutzername darf keine Fluchwörter oder Beleidigungen enthalten. _(Permanenter Ban bis zur Namensänderung)_
+* **3.2** Der Benutzername darf nicht sexistisch oder rassistisch sein. _(Permanenter Ban bis zur Namensänderung)_
 * **3.3** Der Skin darf keine beleidigenden, sexistischen oder rassistischen Merkmale aufweisen. _(Permanenter Ban)_
 * **3.4** Jeder ist für den Schutz seines Accounts selbst verantwortlich.
-* **3.5** Es ist verboten, sich als jemand anderes auszugeben oder den Namen eines Administrators zu imitieren. _(Ban für 7 Tage bis permanenter Ban)
+* **3.5** Es ist verboten, sich als jemand anderes auszugeben oder den Namen eines Administrators zu imitieren. _(Ban für 7 Tage bis permanenter Ban)_
 
-## 4. Spielspass und Fair Play
+## 4. Spielspaß und Fair Play
 * **4.1** Die Verwendung von Software zur Erleichterung des Spiels (Cheats) ist verboten. _(Ban für 7 Tage)_
 * **4.2** Es ist verboten, Texture- oder Ressourcepacks zu verwenden, die das Spielerlebnis vereinfachen (z.B. X-Ray). _(Ban für 7 Tage)_
 * **4.3** Auf verschiedenen Servern gelten unterschiedliche Regeln. Diese finden Sie in der entsprechenden Datei.
-* **4.4** Es ist strengstens verboten, "Lagmaschinen" zu bauen. _(Permanenter Ban)_
+* **4.4** Der Bau von "Lagmaschinen" oder ähnlichen Konstruktionen, die die Serverleistung negativ beeinflussen, ist strengstens verboten. _(Permanenter Ban)_
+* **4.5** Erlaubte Modifikationen: Nur Mods, die keine spielerischen Vorteile bieten und das Spielerlebnis verbessern (z.B. Optifine), sind erlaubt.
+* **4.6** Fairer Handel: Spieler dürfen keine unfairen Handelsmethoden anwenden. Betrug und Abzocke sind verboten. _(Ban für 14 Tage)_
+* **4.7** Betrug: Jeder Versuch, das Wirtschaftssystem des Servers zu betrügen, führt zu einem sofortigen Bann. _(Permanenter Ban)_
 
 ## 5. Bau und World Editing
 * **5.1** Es ist verboten, Software oder Mods zu benutzen, die die Welt manipulieren oder kopieren können. _(Permanenter Ban)_
@@ -50,4 +56,10 @@
 * **9.3** Es ist verboten, Accounts zu verkaufen, egal ob mit Spielwährung oder echter Währung. _(Permanenter Ban)_
 * **9.4** Die Entscheidung der Administratoren bezüglich Sperren ist endgültig, es sei denn, neue, signifikante Informationen werden bereitgestellt.
 
-Stand 13.12.2024 (18:58)
+## 10. Nutzungsbedingungen
+* **10.1** Einverständnis: Mit dem Betreten des Servers erklärst du dich mit diesen Regeln und den Nutzungsbedingungen einverstanden.
+* **10.2** Rechtsverbindlichkeit: Diese Regeln sind rechtsverbindlich und Verstöße können zu temporären oder permanenten Banns führen.
+
+Stand 13.12.2024 (19:55)
+
+© Copyright PlanetMine-Team 2024. Alle Rechte vorbehalten.
