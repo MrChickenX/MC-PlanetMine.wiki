@@ -15,7 +15,7 @@
 * **2.6** Es ist verboten, jegliche Art von Werbung (vor allem für andere Server) zu machen. _(Ban für 30 Tage)_
 * **2.7** Respektiere andere Spieler und deren Meinungen. Belästigungen oder Mobbing sind nicht erlaubt. _(Ban für 7 Tage)_
 * **2.8** Sprachen: In allen Chats gilt Deutsch als Sprache. Es dürfen keine anderen Sprachen verwendet werden (Ausnahme: Englisch). _(Ban für 7 Tage)_
-* **2.9** Kein Spam: Wiederholtes Senden derselben Nachricht oder übermäßiger Einsatz von Großbuchstaben ist untersagt. _(Kick)_
+* **2.9** Kein Spam: Wiederholtes Senden derselben Nachricht oder übermässiger Einsatz von Grossbuchstaben ist untersagt. _(Kick)_
 * **2.10** Aufzeichnungen: Das Aufzeichnen von Voice-Chat-Sitzungen ist nicht erlaubt. _(Ban für 30 Tage)_
 
 ## 3. Registrierung und Profil
@@ -25,7 +25,7 @@
 * **3.4** Jeder ist für den Schutz seines Accounts selbst verantwortlich.
 * **3.5** Es ist verboten, sich als jemand anderes auszugeben oder den Namen eines Administrators zu imitieren. _(Ban für 7 Tage bis permanenter Ban)_
 
-## 4. Spielspaß und Fair Play
+## 4. Spielspass und Fair Play
 * **4.1** Die Verwendung von Software zur Erleichterung des Spiels (Cheats) ist verboten. _(Ban für 7 Tage)_
 * **4.2** Es ist verboten, Texture- oder Ressourcepacks zu verwenden, die das Spielerlebnis vereinfachen (z.B. X-Ray). _(Ban für 7 Tage)_
 * **4.3** Auf verschiedenen Servern gelten unterschiedliche Regeln. Diese finden Sie in der entsprechenden Datei.
@@ -36,7 +36,7 @@
 
 ## 5. Bau und World Editing
 * **5.1** Es ist verboten, Software oder Mods zu benutzen, die die Welt manipulieren oder kopieren können. _(Permanenter Ban)_
-* **5.2** Es dürfen keine anstößigen Bauten erstellt werden. _(Ban für 7 Tage bis permanenter Ban, je nach Schwere)_
+* **5.2** Es dürfen keine anstössigen Bauten erstellt werden. _(Ban für 7 Tage bis permanenter Ban, je nach Schwere)_
 * **5.3** Es ist verboten, den Spawn oder die Lobby zu beschädigen. _(Permanenter Ban)_
 
 ## 6. Regeländerungen
@@ -58,7 +58,7 @@
 
 ## 10. Nutzungsbedingungen
 * **10.1** Einverständnis: Mit dem Betreten des Servers erklärst du dich mit diesen Regeln und den Nutzungsbedingungen einverstanden.
-* **10.2** Rechtsverbindlichkeit: Diese Regeln sind rechtsverbindlich und Verstöße können zu temporären oder permanenten Banns führen.
+* **10.2** Rechtsverbindlichkeit: Diese Regeln sind rechtsverbindlich und Verstösse können zu temporären oder permanenten Banns führen.
 
 Stand 13.12.2024 (19:55)
 
