@@ -1,1 +1,3 @@
-Welcome to the MC-PlanetMine wiki!
+# Übersicht
+
+* Allgemeine Regeln: [Allgemeine Regeln](https://github.com/CoolWorldGitHub/MC-PlanetMine/wiki/PlanetMine-Allgemeine-Regeln#planetmine-regeln)
