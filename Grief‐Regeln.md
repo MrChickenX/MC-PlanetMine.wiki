@@ -17,4 +17,4 @@
 ***
 
 Stand: 13.12.2024 (20:24)
-Copyright PlanetMine-Team 2024 Alle Rechte vorhanden.
+© Copyright PlanetMine-Team 2024 Alle Rechte vorhanden.
