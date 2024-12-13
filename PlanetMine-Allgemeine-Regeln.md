@@ -60,6 +60,7 @@
 * **10.1** Einverständnis: Mit dem Betreten des Servers erklärst du dich mit diesen Regeln und den Nutzungsbedingungen einverstanden.
 * **10.2** Rechtsverbindlichkeit: Diese Regeln sind rechtsverbindlich und Verstösse können zu temporären oder permanenten Banns führen.
 
-Stand 13.12.2024 (19:55)
+***
 
+Stand 13.12.2024 (19:55)
 © Copyright PlanetMine-Team 2024. Alle Rechte vorbehalten.
