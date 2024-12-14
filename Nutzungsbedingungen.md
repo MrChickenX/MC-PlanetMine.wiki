@@ -1,4 +1,4 @@
-# Nutzungsbedingungen für den PlanetMine-Server
+# Nutzungsbedingungen
 
 ## 1. Allgemeines
 - **1.1** Mit dem Betreten des Servers erklärst du dich mit diesen Nutzungsbedingungen und den Serverregeln einverstanden.  
@@ -15,9 +15,7 @@
 - **3.3** Spieler haften für alle Aktivitäten, die mit ihrem Account durchgeführt werden.  
 
 ## 4. Datenschutz
-- **4.1** Der Server speichert personenbezogene Daten wie Benutzernamen, IP-Adressen und Spielaktivitäten.  
-- **4.2** Diese Daten werden ausschliesslich für den Serverbetrieb und zur Durchsetzung der Regeln verwendet.  
-- **4.3** Die Spieler sind für die Sicherheit ihrer persönlichen Daten selbst verantwortlich.  
+- **4.1** Den Datenschutz finden sie unter: [Datenschutz](https://github.com/CoolWorldGitHub/MC-PlanetMine/wiki/Datenschutz#datenschutzrichtlinie-den-planetmine-server)
 
 ## 5. Haftung
 - **5.1** Der Serverbetreiber übernimmt keine Haftung für Schäden, die durch die Nutzung des Servers entstehen.  
