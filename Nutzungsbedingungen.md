@@ -31,5 +31,7 @@
 - **7.1** Sollten einzelne Bestimmungen dieser Nutzungsbedingungen unwirksam sein, bleibt die Gültigkeit der übrigen Bestimmungen unberührt.  
 - **7.2** Es gilt das Recht des Landes, in dem der Serverbetreiber seinen Sitz hat.  
 
+***
+
 **Stand**: 14.12.2024  
 © Copyright PlanetMine-Team 2024. Alle Rechte vorbehalten.
