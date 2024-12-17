@@ -52,36 +52,28 @@ Teleportanfrage ablehnen: `/tpacancel`
 
 ## Rollen spezifische Befehle:   
 
-### Hero
-#### Kits
-Kit Hero: `/kit hero` (Jede 24 Stunden)
+**Hero**  
+Kit Hero: `/kit hero` (Jede 24 Stunden)  
 
-### Titan
-#### Kits
+**Titan**  
 Kit Titan: `/kit titan` (Jede 24 Stunden)  
 
-### Avenger
-#### Kits
+**Avenger**  
 Kit Avenger: `/kit avenger` (Jede 24 Stunden)  
 
-### Overlord
-#### Kits
+**Overlord**  
 Kit Overlord: `/kit overlord` (Jede 24 Stunden)  
 
-### Magister
-#### Kits
+**Magister**  
 Kit Magister: `/kit magister` (Jede 24 Stunden)  
 
-### Imperator
-#### Kits
+**Imperator**  
 Kit imperator: `/kit imperator` (Jede 24 Stunden)  
 
-### Dragon
-#### Kits
+**Dragon**  
 Kit Dragon: `/kit dragon` (Jeden 24 Stunden)  
 
-### Phoenix
-#### Kits
+**Phoenix**  
 Kit Phoenix: `/kit phoenix` (Jede 30 Tage)  
 Kit Dragon: `/kit dragon` (Jede 24 Stunden)
 
