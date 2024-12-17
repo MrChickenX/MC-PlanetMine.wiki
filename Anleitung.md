@@ -1,0 +1,87 @@
+# Befehle
+
+> **Info**   
+> _Befehle, welche spezifisch für eine Rolle gelten sind unten._
+
+## Allgemeine Befehle:
+Teleporiere dich zum Spawn: `/spawn`  
+Bekomme einen Kit: `/kit <kitname>`  
+Du siehst vefügbare Kits mit dem Befehl: `/kits`  
+Teleportiere dich random in die Spielwelt: `/rtp`  
+Öffne die Auctions: `/ah`  
+Öffne den Shop: `/shop`  
+
+### Regionen
+#### Erstellen
+Erstelle eine Region: `/rg claim <name>` 
+* Beispiel: `rg claim` 
+
+#### Eigenschaften Bearbeiten
+Mit `/rg flags` bekommst du eine Liste der Eigenschaften. Du kannst auf dieser die Eigenschaften im Chat auswählen.  
+Du kannst auch Eigenschaften mit einem Befehl geben: `/rg flag <name> <flag> <allow/deny>`
+* Beispiel: `/rg flag myhouse pvp deny`  
+
+#### Mitglieder hinzufügen und entfernen
+Mitglieder in die Region hinzufügen: `/rg addmember <Spielername>`  
+Mitglieder aus der Region entfernen: `/rg removemember <Spielername>`
+
+#### Eigentümer hinzufügen und entfernen
+Eigentümer in die Region hinzufügen: `/rg addowner <Spielername>`  
+Eigentümer aus der Region entfernen: `/rg removeowner <Spielername>`
+
+> ⚠️ **Wichtiger Hinweis:** ⚠️  
+> Wenn du einen Spieler als Eigentümer (Owner) in die Region hinzufügst, bekommt dieser **alle** Rechte der Region. Das heisst, dass alle Eigenschaften der Region bearbeiten kan, Mitglieder und Eigentümer von der Region entfernen kann und die Region sogar löschen kann. Wenn du willst, das bestimme Spieler in der Region Truhen öffnen, bauen, etc. wollen, dann kannst du sie normal als Mitglieder hinzufügen.  
+
+#### Region löschen  
+Du kannst mit: `/rg delete <name>` oder `/rg remove <name>` die Region löschen.  
+
+> ⚠️ **Wichtiger Hinweis:** ⚠️  
+> Wenn du die Region löscht, geht sie für immer verloren.  
+
+### Warps  
+Benutze den Befehl: `/warp <name>` um dich zu einem bestimmten Ort zu teleportieren.  
+Verfügbare Warps:
+* `spawn` - Teleportiert dich zum Spawn.  
+* `pvp` - Teleportiert dich zur PVP Arena.  
+* `actions` - Teleportiert dich zu dem Auctions. (Du kannst die auch mit dem Befehl: `/ah` öffnen)  
+
+### Teleportationen  
+Teleportanfrage senden: `/tpa <Spielername>`  
+Teleportanfrage annehmen: `/tpaccept`  
+Teleportanfrage ablehnen: `/tpacancel`
+
+## Rollen spezifische Befehle:   
+
+### Hero
+#### Kits
+Kit Hero: `/kit hero` (Jede 24 Stunden)
+
+### Titan
+#### Kits
+Kit Titan: `/kit titan` (Jede 24 Stunden)  
+
+### Avenger
+#### Kits
+Kit Avenger: `/kit avenger` (Jede 24 Stunden)  
+
+### Overlord
+#### Kits
+Kit Overlord: `/kit overlord` (Jede 24 Stunden)  
+
+### Magister
+#### Kits
+Kit Magister: `/kit magister` (Jede 24 Stunden)  
+
+### Imperator
+#### Kits
+Kit imperator: `/kit imperator` (Jede 24 Stunden)  
+
+### Dragon
+#### Kits
+Kit Dragon: `/kit dragon` (Jeden 24 Stunden)  
+
+### Phoenix
+#### Kits
+Kit Phoenix: `/kit phoenix` (Jede 30 Tage)  
+Kit Dragon: `/kit dragon` (Jede 24 Stunden)
+
