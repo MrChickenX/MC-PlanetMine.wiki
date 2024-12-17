@@ -68,12 +68,18 @@ Kit Overlord: `/kit overlord` (Jede 24 Stunden)
 Kit Magister: `/kit magister` (Jede 24 Stunden)  
 
 **Imperator**  
-Kit imperator: `/kit imperator` (Jede 24 Stunden)  
+Kit Imperator: `/kit imperator` (Jede 24 Stunden)  
+Kit Plus: `/kip plus` (Jede 30 Tage)  
 
 **Dragon**  
 Kit Dragon: `/kit dragon` (Jeden 24 Stunden)  
+Kit Plus: `/kit plus` (Jede 30 Tage)  
+Kit PlusPro: `/kit pluspro` (Jede 30 Tage)  
+Flug: `/fly`  
 
 **Phoenix**  
 Kit Phoenix: `/kit phoenix` (Jede 30 Tage)  
-Kit Dragon: `/kit dragon` (Jede 24 Stunden)
+Kit Dragon: `/kit dragon` (Jede 24 Stunden)  
+Kit Plus: `/kit plus` (Jede 30 Tage)  
+Kit PlusPro: `/kit pluspro` (Jede 30 Tage)  
 
