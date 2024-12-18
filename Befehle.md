@@ -1,3 +1,25 @@
+# Verzeichnis
+
+* [Allgemeine Befehle](https://github.com/CoolWorldGitHub/MC-PlanetMine/wiki/Anleitung#allgemeine-befehle)
+* [Regionen](https://github.com/CoolWorldGitHub/MC-PlanetMine/wiki/Anleitung#regionen)
+  * [Erstellen](https://github.com/CoolWorldGitHub/MC-PlanetMine/wiki/Anleitung#erstellen)
+  * [Eigenschaften](https://github.com/CoolWorldGitHub/MC-PlanetMine/wiki/Anleitung#eigenschaften-bearbeiten)
+  * [Mitglieder](https://github.com/CoolWorldGitHub/MC-PlanetMine/wiki/Anleitung#mitglieder-hinzuf%C3%BCgen-und-entfernen)
+  * [Eigentümer](https://github.com/CoolWorldGitHub/MC-PlanetMine/wiki/Anleitung#eigent%C3%BCmer-hinzuf%C3%BCgen-und-entfernen)
+  * [Löschung](https://github.com/CoolWorldGitHub/MC-PlanetMine/wiki/Anleitung#region-l%C3%B6schen)
+* [Warps](https://github.com/CoolWorldGitHub/MC-PlanetMine/wiki/Anleitung#warps)
+* [Teleportationen](https://github.com/CoolWorldGitHub/MC-PlanetMine/wiki/Anleitung#teleportationen)
+* [Rollenspezifische Befehle](https://github.com/CoolWorldGitHub/MC-PlanetMine/wiki/Anleitung#rollen-spezifische-befehle)
+  * [Hero](https://github.com/CoolWorldGitHub/MC-PlanetMine/wiki/Anleitung/#hero)
+  * [Titan](https://github.com/CoolWorldGitHub/MC-PlanetMine/wiki/Anleitung/#titan)
+  * [Avenger](https://github.com/CoolWorldGitHub/MC-PlanetMine/wiki/Anleitung/#avenger)
+  * [Overlord](https://github.com/CoolWorldGitHub/MC-PlanetMine/wiki/Anleitung/#overlord)
+  * [Magister](https://github.com/CoolWorldGitHub/MC-PlanetMine/wiki/Anleitung/#magister)
+  * [Imperator](https://github.com/CoolWorldGitHub/MC-PlanetMine/wiki/Anleitung/#imperator)
+  * [Dragon](https://github.com/CoolWorldGitHub/MC-PlanetMine/wiki/Anleitung/#dragon)
+  * [Phoenix](https://github.com/CoolWorldGitHub/MC-PlanetMine/wiki/Anleitung/#phoenix)
+
+
 # Befehle
 
 > **Info**   
@@ -52,32 +74,32 @@ Teleportanfrage ablehnen: `/tpacancel`
 
 ## Rollen spezifische Befehle:   
 
-**Hero**  
+### Hero  
 Kit Hero: `/kit hero` (Jede 24 Stunden)  
 
-**Titan**  
+### Titan  
 Kit Titan: `/kit titan` (Jede 24 Stunden)  
 
-**Avenger**  
+### Avenger  
 Kit Avenger: `/kit avenger` (Jede 24 Stunden)  
 
-**Overlord**  
+### Overlord  
 Kit Overlord: `/kit overlord` (Jede 24 Stunden)  
 
-**Magister**  
+### Magister  
 Kit Magister: `/kit magister` (Jede 24 Stunden)  
 
-**Imperator**  
+### Imperator  
 Kit Imperator: `/kit imperator` (Jede 24 Stunden)  
 Kit Plus: `/kip plus` (Jede 30 Tage)  
 
-**Dragon**  
+### Dragon  
 Kit Dragon: `/kit dragon` (Jeden 24 Stunden)  
 Kit Plus: `/kit plus` (Jede 30 Tage)  
 Kit PlusPro: `/kit pluspro` (Jede 30 Tage)  
 Flug: `/fly`  
 
-**Phoenix**  
+### Phoenix  
 Kit Phoenix: `/kit phoenix` (Jede 30 Tage)  
 Kit Dragon: `/kit dragon` (Jede 24 Stunden)  
 Kit Plus: `/kit plus` (Jede 30 Tage)  
