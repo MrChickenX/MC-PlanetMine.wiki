@@ -72,6 +72,10 @@ Teleportanfrage senden: `/tpa <Spielername>`
 Teleportanfrage annehmen: `/tpaccept`  
 Teleportanfrage ablehnen: `/tpacancel`
 
+### Währung  
+Seinen Balance sehen: `/balance` (Du siehst ihn auf dem Scoreboard)  
+Jemandem Geld Überweisen: `/pay <Spieler> <Anzahl>`  
+
 ## Rollen spezifische Befehle:   
 
 ### Hero  
