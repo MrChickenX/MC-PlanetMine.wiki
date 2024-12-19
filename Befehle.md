@@ -26,12 +26,16 @@
 > _Befehle, welche spezifisch für eine Rolle gelten sind unten._
 
 ## Allgemeine Befehle:
+Öffne das Hauptmenu: `/menu`  
+Öffne den Tourguide: `/guide`  
+Öffne den die Auctions: `/ah`  
+Öffne den Shop: `/shop`  
+Öffne das Kitmenu `/kit`  
+
 Teleporiere dich zum Spawn: `/spawn`  
 Bekomme einen Kit: `/kit <kitname>`  
 Du siehst vefügbare Kits mit dem Befehl: `/kits`  
 Teleportiere dich random in die Spielwelt: `/rtp`  
-Öffne die Auctions: `/ah`  
-Öffne den Shop: `/shop`  
 
 ### Regionen
 #### Erstellen
