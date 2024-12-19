@@ -33,8 +33,7 @@
 Öffne das Kitmenu `/kit`  
 
 Teleporiere dich zum Spawn: `/spawn`  
-Bekomme einen Kit: `/kit <kitname>`  
-Du siehst vefügbare Kits mit dem Befehl: `/kits`  
+Erwerbe einen Kit: `/kit <kitname>`  
 Teleportiere dich random in die Spielwelt: `/rtp`  
 
 ### Regionen
